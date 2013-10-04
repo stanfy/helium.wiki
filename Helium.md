@@ -1,7 +1,7 @@
 Helium is a DSL for REST API specifications and also a Java API for processing descriptions written in this language.
 
 Currently Java API contains handlers for:
-* [API tests generation][ApiTestsGeneration]
+* [API tests generation](API-Tests-Generation)
 
 ##DSL Example
 
@@ -37,5 +37,4 @@ service {
 }
 
 ```
-
 
