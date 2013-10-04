@@ -129,3 +129,12 @@ You may write asserts like:
 assert !someResponse.body.name.empty : "Name is empty" // will fail for {"name":""}
 assert someResponse.body.venues[0].favorite : "Name is empty" // will fail for {"vanues":[{"favorite":false}]}
 ```
+
+You can store some values in order to share them between before, after, and main actions of scenario. Use
+```groovy
+store "NUMBER", 15
+```
+to store the value. It may be accessed via the specified name later
+```
+assert NUMBER == 15
+```
