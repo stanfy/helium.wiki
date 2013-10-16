@@ -1,6 +1,6 @@
 You can pass dates as `string` or create custom `type`.
 
-
+```groovy
 	type "timestamp" spec {
 	  description "Date and time"
 	  from("json") {
@@ -10,6 +10,7 @@ You can pass dates as `string` or create custom `type`.
 	    asDate("yyyy-MM-dd'T'HH:mm:ss.SSSZ")
 	  }
 	}
+```
 
 Helium uses [JodaTime](http://www.joda.org/joda-time/) to parse and print dates - e.g. [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) date-time format is "yyyy-MM-dd'T'HH:mm:ss.SSSZZ". 
 
