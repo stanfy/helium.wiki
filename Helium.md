@@ -2,6 +2,7 @@ Helium is a DSL for REST API specifications and also a Java API for processing d
 
 Currently Java API contains handlers for:
 * [API tests generation](API-Tests-Generation)
+* [Java source code generation](Java-Source-Code-Generation)
 
 ##DSL Example
 
