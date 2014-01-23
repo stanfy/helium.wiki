@@ -24,7 +24,7 @@ options.setCustomPrimitivesMapping(Collections.singletonMap("timestamp", "java.u
 options.setPrettifyNames(true);
 ```
 
-Default behaviour of the handler is to create a POJO class. However it's possible to add additional 
+Default behaviour of the handler is to create a POJO classes. However it's possible to add additional 
 features to generated classes specifying class writer wrapper.
 Available wrappers can be found in `Writers` class:
 * `gson()` - will add Google Gson's `@SerializedName` annotations to generated fields
