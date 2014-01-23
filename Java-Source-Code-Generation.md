@@ -15,7 +15,7 @@ options.setAddSetters(true);
 // generate getter methods
 options.setAddGetters(true);
 // set collection type to represent sequences (default is List)
-options.setSequenceCollectionName('java.util.ArrayList') // will make ArrayList<SomeType> field;
+options.setSequenceCollectionName("java.util.ArrayList") // will make ArrayList<SomeType> field;
 // or use arrays instead
 options.useArraysForSequences(); // will make SomeType[] field
 // set mapping of custom primitive types to Java classes
