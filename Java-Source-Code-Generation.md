@@ -32,13 +32,13 @@ Available wrappers can be found in `Writers` class:
 * `chain()` - will allow to combine multiple wrappers (like `chain(gson(), androidParcelable())`, which will both add Gson annotations and implement Android's `Parcelable`)
 
 Wrapper can be set in generator options:
-```
+```java
 import static com.stanfy.helium.handler.codegen.java.entity.Writers.*;
 options.setWriterWrapper(chain(gson(), androidParcelable()));
 ```
 
 Entity generator handler can be used as follows:
-```
+```java
 helium.processBy(new EntitiesGenerator(new File("output"), options));
 ```
 
