@@ -43,3 +43,38 @@ helium.processBy(new EntitiesGenerator(new File("output"), options));
 ```
 
 # Constants generation
+Handler `JavaConstantsGenerator` can generate classes with defined message field names as constants.
+Considering a message in a spec
+```groovy
+type 'Book' message {
+  title 'string'
+  annotation 'string'
+  author 'string'
+} 
+```
+the handler can generate the following class:
+```java
+public class BookConstants {
+  public static final String TITLE = "title";
+  public static final String ANNOTATION = "annotation";
+  public static final String AUTHOR = "author";
+}
+```
+You may also customize how to generate constant names with handler options (`ConstantsGeneratorOptions`):
+```java
+options.setPackageName("com.example");
+options.setNameConverter(new ConstantNameConverter() {
+  @Override
+  public String constantFrom(final Field field) {
+    return "COLUMN_" + field.getCanonicalName().toUpperCase(Locale.US);
+  }
+});
+```
+Then generated class will be:
+```java
+public class BookConstants {
+  public static final String COLUMN_TITLE = "title";
+  public static final String COLUMN_ANNOTATION = "annotation";
+  public static final String COLUMN_AUTHOR = "author";
+}
+```
