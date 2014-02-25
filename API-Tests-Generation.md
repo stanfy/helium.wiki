@@ -129,6 +129,11 @@ You may write asserts like:
 assert !someResponse.body.name.empty : "Name is empty" // will fail for {"name":""}
 assert someResponse.body.venues[0].favorite : "Name is empty" // will fail for {"vanues":[{"favorite":false}]}
 ```
+If assertion condition is not satisfied, scenario will be interrupted. To avoid interruption you may use `report` command:
+```groovy
+report "Received list does not contain any items"
+```
+After invoking `report`, scenario continues its execution, but the corresponding unit test fails adding provided message to the report.
 
 You can store some values in order to share them between before, after, and main actions of scenario. Use
 ```groovy
