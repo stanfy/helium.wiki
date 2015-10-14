@@ -115,6 +115,10 @@ Results of service methods execution are wrapped HTTP responses. You can:
 someResponse.mustSucceed()
 someResponse.mustBeClientError()
 ```
+* access HTTP status code
+```groovy
+someResponse.statusCode == 417
+```
 * access HTTP headers like
 ```groovy
 someResponse.httpHeaders['NAME']
